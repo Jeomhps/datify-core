@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # Update package.json and regenerate package-lock.json for npm dependencies.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Preserve exact version pins while moving them to new releases.
+    versioning-strategy: "increase"
+
+  # Keep the SHA-pinned GitHub Actions in workflows up to date.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
