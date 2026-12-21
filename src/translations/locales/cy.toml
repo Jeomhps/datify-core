@@ -18,10 +18,12 @@
 
 [days.format.narrow]
 1 = "Ll"
-2 = "M"
-3 = "M"
+2 = "Ma"
+3 = "Me"
 4 = "I"
 5 = "G"
+6 = "Sa"
+7 = "Su"
 
 [days.stand-alone.wide]
 1 = "Dydd Llun"
@@ -43,10 +45,12 @@
 
 [days.stand-alone.narrow]
 1 = "Ll"
-2 = "M"
-3 = "M"
+2 = "Ma"
+3 = "Me"
 4 = "I"
 5 = "G"
+6 = "Sa"
+7 = "Su"
 
 [months.format.wide]
 1 = "Ionawr"

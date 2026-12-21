@@ -140,5 +140,5 @@
 full = "y-'ж'., d-MMMM, EEEE"
 long = "y-'ж'., d-MMMM"
 medium = "y-'ж'., d-MMM"
-short = "d/M/yy"
+short = "dd.MM.yy"
 

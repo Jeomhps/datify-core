@@ -30,13 +30,13 @@
 7 = "søndag"
 
 [days.stand-alone.abbreviated]
-1 = "mån"
-2 = "tys"
-3 = "ons"
-4 = "tor"
-5 = "fre"
-6 = "lau"
-7 = "søn"
+1 = "må."
+2 = "ty."
+3 = "on."
+4 = "to."
+5 = "fr."
+6 = "la."
+7 = "sø."
 
 [days.stand-alone.narrow]
 3 = "O"

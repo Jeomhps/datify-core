@@ -62,6 +62,20 @@
 11 = "novèmber"
 12 = "dzèmber"
 
+[months.format.narrow]
+1 = "g"
+2 = "f"
+3 = "m"
+4 = "a"
+5 = "m"
+6 = "g"
+7 = "l"
+8 = "a"
+9 = "s"
+10 = "u"
+11 = "n"
+12 = "d"
+
 [months.stand-alone.wide]
 1 = "gené"
 2 = "fërvé"

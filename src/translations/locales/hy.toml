@@ -138,7 +138,7 @@
 
 [patterns]
 full = "y թ. MMMM d, EEEE"
-long = "dd MMMM, y թ."
-medium = "dd MMM, y թ."
+long = "y թ. MMMM d"
+medium = "y թ. MMM d"
 short = "dd.MM.yy"
 

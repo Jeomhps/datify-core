@@ -1,0 +1,95 @@
+[days.format.wide]
+1 = "Ukabʼ qʼij"
+2 = "Urox qʼij"
+3 = "Ukaj qʼij"
+4 = "Roʼ qʼij"
+5 = "Uwaq qʼij"
+6 = "Wuq qʼij"
+7 = "Nabʼe qʼij"
+
+[days.format.abbreviated]
+1 = "Ukabʼ qʼij"
+2 = "Urox qʼij"
+3 = "Ukaj qʼij"
+4 = "Roʼ qʼij"
+5 = "Uwaq qʼij"
+6 = "Wuq qʼij"
+7 = "Nabʼe qʼij"
+
+[days.stand-alone.wide]
+1 = "Ukabʼ qʼij"
+2 = "Urox qʼij"
+3 = "Ukaj qʼij"
+4 = "Roʼ qʼij"
+5 = "Uwaq qʼij"
+6 = "Wuq qʼij"
+7 = "Nabʼe qʼij"
+
+[days.stand-alone.abbreviated]
+1 = "Ukabʼ qʼij"
+2 = "Urox qʼij"
+3 = "Ukaj qʼij"
+4 = "Roʼ qʼij"
+5 = "Uwaq qʼij"
+6 = "Wuq qʼij"
+7 = "Nabʼe qʼij"
+
+[months.format.wide]
+1 = "Nabʼe ikʼ"
+2 = "Ukabʼ ikʼ"
+3 = "Urox ikʼ"
+4 = "Ukaj ikʼ"
+5 = "Uroʼ ikʼ"
+6 = "Uwaq ikʼ"
+7 = "Uwuq ikʼ"
+8 = "Uwajxaq ikʼ"
+9 = "Ubʼelej ikʼ"
+10 = "Ulajuj ikʼ"
+11 = "Rujulaʼj ikʼ"
+12 = "Rukabʼlaʼj ikʼ"
+
+[months.format.abbreviated]
+1 = "Nabʼe ikʼ"
+2 = "Ukabʼ ikʼ"
+3 = "Urox ikʼ"
+4 = "Ukaj ikʼ"
+5 = "Uroʼ ikʼ"
+6 = "Uwaq ikʼ"
+7 = "Uwuq ikʼ"
+8 = "Uwajxaq ikʼ"
+9 = "Ubʼelej ikʼ"
+10 = "Ulajuj ikʼ"
+11 = "Rujulaʼj ikʼ"
+12 = "Rukabʼlaʼj ikʼ"
+
+[months.stand-alone.wide]
+1 = "Nabʼe ikʼ"
+2 = "Ukabʼ ikʼ"
+3 = "Urox ikʼ"
+4 = "Ukaj ikʼ"
+5 = "Uroʼ ikʼ"
+6 = "Uwaq ikʼ"
+7 = "Uwuq ikʼ"
+8 = "Uwajxaq ikʼ"
+9 = "Ubʼelej ikʼ"
+10 = "Ulajuj ikʼ"
+11 = "Rujulaʼj ikʼ"
+12 = "Rukabʼlaʼj ikʼ"
+
+[months.stand-alone.abbreviated]
+1 = "Nabʼe ikʼ"
+2 = "Ukabʼ ikʼ"
+3 = "Urox ikʼ"
+4 = "Ukaj ikʼ"
+5 = "Uroʼ ikʼ"
+6 = "Uwaq ikʼ"
+7 = "Uwuq ikʼ"
+8 = "Uwajxaq ikʼ"
+9 = "Ubʼelej ikʼ"
+10 = "Ulajuj ikʼ"
+11 = "Rujulaʼj ikʼ"
+12 = "Rukabʼlaʼj ikʼ"
+
+[patterns]
+short = "d/M/yy"
+

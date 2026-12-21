@@ -137,6 +137,6 @@
 12 = "ဒ"
 
 [patterns]
-full = "y MMMM d EEEE"
+full = "y MMMM d၊ EEEE"
 short = "d/M/yy"
 

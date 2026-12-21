@@ -109,8 +109,8 @@
 12 = "جەلتوقسان"
 
 [patterns]
-full = "y، d- MMMM، EEEE"
-long = "y، d- MMMM"
-medium = "y، d- MMM"
+full = "y، d-MMMM، EEEE"
+long = "y، d-MMMM"
+medium = "y، d-MMM"
 short = "dd-MM-y"
 
