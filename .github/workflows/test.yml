@@ -22,7 +22,7 @@ jobs:
         run: node tools/check-invariants.mjs
 
       - name: Install tytanic
-        uses: taiki-e/install-action@e49978b799e49ff429d162b7a30601a569ab6538 # v2.81.1
+        uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2.91.4
         with:
           tool: tytanic@0.2.2
 
