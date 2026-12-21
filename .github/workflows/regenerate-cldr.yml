@@ -1,0 +1,55 @@
+name: Regenerate CLDR Data
+
+# After a dependency update is merged, regenerate the committed CLDR data from
+# the exact versions in package-lock.json and open a follow-up PR if it changed.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - package.json
+      - package-lock.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "20"
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Generate per-locale data + index
+        run: npm run generate
+
+      - name: Check data invariants
+        run: node tools/check-invariants.mjs
+
+      - name: Open PR if the generated data changed
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: main
+          branch: cldr-regenerate
+          delete-branch: true
+          commit-message: "chore: regenerate CLDR data"
+          title: "chore: regenerate CLDR data"
+          body: |
+            Regenerated the per-locale CLDR data and index from the dependency
+            versions locked in `package-lock.json`. Review the diff before merging.
+          add-paths: |
+            src/translations/**
