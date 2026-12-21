@@ -1,38 +1,54 @@
 [days.format.wide]
-1 = "LuʼKutan"
-2 = "MarʼKutan"
-3 = "MerʼKutan"
+1 = "Luʼkutan"
+2 = "Markutan"
+3 = "Merkutan"
 4 = "JueʼKutan"
-5 = "VierʼKutan"
-6 = "SabʼKutan"
+5 = "Vierkutan"
+6 = "Sabʼkutan"
 7 = "Doʼkutan"
 
 [days.format.abbreviated]
-1 = "LuʼKutan"
-2 = "MarʼKutan"
-3 = "MerʼKutan"
-4 = "JueʼKutan"
-5 = "VierʼKutan"
-6 = "SabʼKutan"
-7 = "Doʼkutan"
+1 = "LU"
+2 = "MA"
+3 = "MR"
+4 = "ROʼ"
+5 = "XWA"
+6 = "XWU"
+7 = "XBʼ"
+
+[days.format.narrow]
+1 = "L"
+2 = "MA"
+3 = "MR"
+4 = "J"
+5 = "V"
+7 = "D"
 
 [days.stand-alone.wide]
-1 = "LuʼKutan"
-2 = "MarʼKutan"
-3 = "MerʼKutan"
+1 = "Luʼkutan"
+2 = "Markutan"
+3 = "Merkutan"
 4 = "JueʼKutan"
-5 = "VierʼKutan"
-6 = "SabʼKutan"
+5 = "Vierkutan"
+6 = "Sabʼkutan"
 7 = "Doʼkutan"
 
 [days.stand-alone.abbreviated]
-1 = "LuʼKutan"
-2 = "MarʼKutan"
-3 = "MerʼKutan"
-4 = "JueʼKutan"
-5 = "VierʼKutan"
-6 = "SabʼKutan"
-7 = "Doʼkutan"
+1 = "XK"
+2 = "RO"
+3 = "XKA"
+4 = "ROʼ"
+5 = "XWA"
+6 = "XWU"
+7 = "XBʼ"
+
+[days.stand-alone.narrow]
+1 = "L"
+2 = "MA"
+3 = "MR"
+4 = "J"
+5 = "V"
+7 = "D"
 
 [months.format.wide]
 1 = "Xbʼeen Po"
@@ -62,6 +78,20 @@
 11 = "Xjunlaj Po"
 12 = "Xkabʼlaj Po"
 
+[months.format.narrow]
+1 = "Bʼ"
+2 = "K"
+3 = "O"
+4 = "KAA"
+5 = "Oʼ"
+6 = "WQ"
+7 = "WU"
+8 = "WQ"
+9 = "BʼE"
+10 = "LA"
+11 = "JU"
+12 = "KBʼ"
+
 [months.stand-alone.wide]
 1 = "Xbʼeen Po"
 2 = "Xkabʼ Po"
@@ -89,4 +119,24 @@
 10 = "Xlajee Po"
 11 = "Xjunlaj Po"
 12 = "Xkabʼlaj Po"
+
+[months.stand-alone.narrow]
+1 = "Bʼ"
+2 = "K"
+3 = "O"
+4 = "KAA"
+5 = "Oʼ"
+6 = "WA"
+7 = "WU"
+8 = "WQ"
+9 = "BʼE"
+10 = "LA"
+11 = "JU"
+12 = "KBʼ"
+
+[patterns]
+full = "EEEE, d, MMMM, y"
+long = "d, MMMM, y"
+medium = "d, MMM, y"
+short = "d/M/yy"
 

@@ -138,7 +138,6 @@
 
 [patterns]
 full = "EEEE, 'la' d-'a' 'de' MMMM y"
-long = "y-MMMM-dd"
-medium = "y-MMM-dd"
-short = "yy-MM-dd"
+long = "d MMMM y"
+medium = "d MMM y"
 

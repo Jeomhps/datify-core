@@ -140,5 +140,5 @@
 full = "d, MMMM y, EEEE"
 long = "d MMMM, y"
 medium = "d MMM, y"
-short = "dd-MM-yy"
+short = "d/M/yy"
 

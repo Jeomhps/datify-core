@@ -1,11 +1,11 @@
 [days.format.wide]
-1 = "bazar ertəsi"
-2 = "çərşənbə axşamı"
-3 = "çərşənbə"
-4 = "cümə axşamı"
-5 = "cümə"
-6 = "şənbə"
-7 = "bazar"
+1 = "Bazar ertəsi"
+2 = "Çərşənbə axşamı"
+3 = "Çərşənbə"
+4 = "Cümə axşamı"
+5 = "Cümə"
+6 = "Şənbə"
+7 = "Bazar"
 
 [days.format.abbreviated]
 1 = "B.e."
@@ -26,13 +26,13 @@
 7 = "7"
 
 [days.stand-alone.wide]
-1 = "bazar ertəsi"
-2 = "çərşənbə axşamı"
-3 = "çərşənbə"
-4 = "cümə axşamı"
-5 = "cümə"
-6 = "şənbə"
-7 = "bazar"
+1 = "Bazar ertəsi"
+2 = "Çərşənbə axşamı"
+3 = "Çərşənbə"
+4 = "Cümə axşamı"
+5 = "Cümə"
+6 = "Şənbə"
+7 = "Bazar"
 
 [days.stand-alone.abbreviated]
 1 = "B.E."
@@ -80,6 +80,20 @@
 11 = "noy"
 12 = "dek"
 
+[months.format.narrow]
+1 = "01"
+2 = "02"
+3 = "03"
+4 = "04"
+5 = "05"
+6 = "06"
+7 = "07"
+8 = "08"
+9 = "09"
+10 = "o"
+11 = "n"
+12 = "d"
+
 [months.stand-alone.wide]
 1 = "yanvar"
 2 = "fevral"
@@ -108,8 +122,22 @@
 11 = "noy"
 12 = "dek"
 
+[months.stand-alone.narrow]
+1 = "y"
+2 = "f"
+3 = "m"
+4 = "a"
+5 = "m"
+6 = "i"
+7 = "i"
+8 = "a"
+9 = "s"
+10 = "o"
+11 = "n"
+12 = "d"
+
 [patterns]
-full = "d MMMM y, EEEE"
+full = "EEEE, d MMMM y"
 long = "d MMMM y"
 medium = "d MMM y"
 short = "dd.MM.yy"

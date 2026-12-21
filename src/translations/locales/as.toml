@@ -17,13 +17,13 @@
 7 = "দেও"
 
 [days.format.narrow]
-1 = "স"
+1 = "সো"
 2 = "ম"
-3 = "ব"
-4 = "ব"
-5 = "শ"
+3 = "বু"
+4 = "বৃ"
+5 = "শু"
 6 = "শ"
-7 = "দ"
+7 = "দে"
 
 [days.stand-alone.wide]
 1 = "সোমবাৰ"
@@ -44,13 +44,13 @@
 7 = "দেও"
 
 [days.stand-alone.narrow]
-1 = "স"
+1 = "সো"
 2 = "ম"
-3 = "ব"
-4 = "ব"
-5 = "শ"
+3 = "বু"
+4 = "বৃ"
+5 = "শু"
 6 = "শ"
-7 = "দ"
+7 = "দে"
 
 [months.format.wide]
 1 = "জানুৱাৰী"
@@ -137,8 +137,6 @@
 12 = "ড"
 
 [patterns]
-full = "EEEE, d MMMM, y"
 long = "d MMMM, y"
-medium = "dd-MM-y"
 short = "d-M-y"
 

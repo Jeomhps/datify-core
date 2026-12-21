@@ -137,7 +137,7 @@
 12 = "D"
 
 [patterns]
-full = "d MMMM y EEEE"
+full = "d MMMM y, EEEE"
 long = "d MMMM y"
 medium = "d MMM y"
 short = "dd.MM.y"

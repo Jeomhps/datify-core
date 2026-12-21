@@ -137,7 +137,7 @@
 12 = "Д"
 
 [patterns]
-full = "d MMMM, EEEE, y 'й'."
+full = "EEEE, d MMMM y 'й'."
 long = "d MMMM, y 'й'."
 medium = "d MMM, y 'й'."
 short = "dd.MM.y"
