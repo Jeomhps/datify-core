@@ -8,6 +8,6 @@
     "generate": "node tools/generate-cldr.mjs"
   },
   "dependencies": {
-    "cldr-dates-full": "49.0.0"
+    "cldr-dates-full": "49.1.0"
   }
 }
